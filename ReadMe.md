@@ -86,7 +86,7 @@ Circular Buffer uses First-In and First Put principle. Meaning the element oldes
 <p>Then we increment the cb-&gt;start to read point the next unread memory address. (wrapping back to cb-&gt;buffer, If it reaches cb-&gt;buffer_end.). Passing val as a pointer let’s pop() return a bool status (true/false) while simultaneously outputting the reterived byte.</p>
 <h2 id="project-structure">Project Structure</h2>
 <p>Project is written with clean code with This project is organized with a clean separation of concerns, keeping interface declarations, core implementation, and test cases in dedicated directories.</p>
-<p><img src="assets/folder_structure.png" alt="Project Folder Structure"></p>
+<p><img src="assets/folder_structure.svg" alt="Project Folder Structure"></p>
 <p><strong>Folder Structure</strong><br>
 Folder structure is divided into 3 parts.</p>
 <ol>
